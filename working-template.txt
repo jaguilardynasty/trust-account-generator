@@ -1,0 +1,48 @@
+TRUST AGREEMENT
+
+===================================
+BASIC INFORMATION
+===================================
+Trust Name: {trust_name}
+Company: {company_name}
+Transfer Date: {transfer_date}
+Equity Amount: {equity_amount}
+
+===================================
+GRANTOR INFORMATION
+===================================
+Full Name: {grantor.full_name}
+First Name: {grantor.first_name}
+Last Name: {grantor.last_name}
+Email: {grantor.email}
+Phone: {grantor.phone}
+Address: {grantor.address}
+
+===================================
+BENEFICIARIES
+===================================
+{#beneficiaries}
+• {full_name}
+  - First Name: {first_name}
+  - Last Name: {last_name}
+  - Distribution: {distribution_percentage}%
+
+{/beneficiaries}
+
+===================================
+TRUSTEE
+===================================
+Trustee Name: {trustee.full_name}
+Email: {trustee.email}
+Phone: {trustee.phone}
+
+===================================
+ASSETS TO TRANSFER
+===================================
+{#assets}
+• {asset_name}
+  Description: {asset_description}
+
+{/assets}
+
+This document was generated automatically using docx-templates syntax. 

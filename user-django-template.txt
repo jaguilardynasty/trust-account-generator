@@ -1,0 +1,30 @@
+TRUST AGREEMENT
+
+Trust Name: {{ trust_name }}
+Company: {{ company_name }}
+Trust Number: {{ trust_number }}
+
+GRANTOR INFORMATION
+Full Name: {{ grantor.full_name }}
+First Name: {{ grantor.first_name }}
+Last Name: {{ grantor.last_name }}
+Email: {{ grantor.email }}
+Phone: {{ grantor.phone }}
+Address: {{ grantor.address.address1 }}
+
+BENEFICIARIES
+{% for beneficiary in beneficiary %}
+• {{ beneficiary.full_name }}
+  - First Name: {{ beneficiary.first_name }}
+  - Last Name: {{ beneficiary.last_name }}
+  - Distribution: {{ beneficiary.distribution_percentage }}%
+{% endfor %}
+
+ASSETS TO TRANSFER
+{% for asset in asset %}
+• {{ asset.asset_name }}
+  Description: {{ asset.asset_description }}
+{% endfor %}
+
+This document was generated on {{ timestamp }} using Django/Jinja2 syntax
+that is automatically converted to work with docx-templates. 

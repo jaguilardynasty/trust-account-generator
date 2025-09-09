@@ -1,0 +1,11 @@
+SIMPLE GRANTORS TEST
+
+Trust Name: {{ trust_name }}
+
+GRANTORS:
+{% for grantor in grantors %}
+Name: {{ grantor.full_name }}
+Email: {{ grantor.email }}
+{% endfor %}
+
+End of test template. 

@@ -1,0 +1,67 @@
+TRUST AGREEMENT
+
+=====================================
+TRUST INFORMATION
+=====================================
+Trust Name: % trust_name %
+Company: % company_name %  
+Trust Number: % trust_number %
+Transfer Date: % transfer_date %
+Equity Amount: % equity_amount %
+
+=====================================
+GRANTOR INFORMATION  
+=====================================
+Full Name: {{ grantor.full_name }}
+First Name: {{ grantor.first_name }}
+Last Name: {{ grantor.last_name }}
+Email: {{ grantor.email }}
+Phone: {{ grantor.phone }}
+Address: {{ grantor.address.address1 }}
+
+=====================================
+BENEFICIARIES
+=====================================
+{% for beneficiary in beneficiaries %}
+• {{ beneficiary.full_name }}
+  - First Name: {{ beneficiary.first_name }}
+  - Last Name: {{ beneficiary.last_name }}
+  - Distribution: {{ beneficiary.distribution_percentage }}%
+
+{% endfor %}
+
+=====================================
+TRUSTEE INFORMATION
+=====================================
+Trustee: {{ trustee.full_name }}
+Email: {{ trustee.email }}
+Phone: {{ trustee.phone }}
+
+=====================================
+ASSETS TO TRANSFER
+=====================================
+{% for asset in assets %}
+• {{ asset.asset_name }}
+  Description: {{ asset.asset_description }}
+
+{% endfor %}
+
+=====================================
+LEGAL NOTICE
+=====================================
+This Trust Agreement was executed on % transfer_date % for the benefit of the named beneficiaries.
+
+The Grantor, {{ grantor.full_name }}, hereby transfers the following assets to % trust_name %:
+
+{% for asset in assets %}
+- {{ asset.asset_name }}: {{ asset.asset_description }}
+{% endfor %}
+
+Total beneficiaries: {{ beneficiaries|length }}
+
+=====================================
+
+This document was automatically generated using Django/Jinja2 template syntax, 
+compatible with Trust Company applications.
+
+Generated on: % timestamp % 

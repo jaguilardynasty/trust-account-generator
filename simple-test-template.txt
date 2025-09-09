@@ -1,0 +1,14 @@
+Trust Agreement
+
+Trust Name: {{ trust_name }}
+Company: {{ company_name }}
+
+Grantor: {{ grantor.full_name }}
+Email: {{ grantor.email }}
+
+BENEFICIARIES:
+{% for beneficiary in beneficiary %}
+• {{ beneficiary.full_name }} - {{ beneficiary.distribution_percentage }}%
+{% endfor %}
+
+This is a simple test template. 

@@ -1,0 +1,58 @@
+TRUST AGREEMENT
+
+=====================================
+TRUST INFORMATION
+=====================================
+Trust Name: {{ trust_name }}
+Company: {{ company_name }}  
+Trust Number: {{ trust_number }}
+
+=====================================
+GRANTOR INFORMATION  
+=====================================
+Full Name: {{ grantor.full_name }}
+First Name: {{ grantor.first_name }}
+Last Name: {{ grantor.last_name }}
+Email: {{ grantor.email }}
+Phone: {{ grantor.phone }}
+Address: {{ grantor.address.address1 }}
+
+=====================================
+BENEFICIARIES
+=====================================
+{% for item in beneficiary %}
+• {{ item.full_name }}
+  - First Name: {{ item.first_name }}
+  - Last Name: {{ item.last_name }}
+  - Distribution: {{ item.distribution_percentage }}%
+
+{% endfor %}
+
+=====================================
+ASSETS TO TRANSFER
+=====================================
+{% for item in asset %}
+• {{ item.asset_name }}
+  Description: {{ item.asset_description }}
+
+{% endfor %}
+
+=====================================
+LEGAL NOTICE
+=====================================
+This Trust Agreement was executed for {{ grantor.full_name }}.
+
+The Grantor hereby transfers the following assets to {{ trust_name }}:
+
+{% for item in asset %}
+- {{ item.asset_name }}: {{ item.asset_description }}
+{% endfor %}
+
+Total beneficiaries: {{ beneficiary|length }}
+
+=====================================
+
+This document was automatically generated using Django/Jinja2 template syntax, 
+which is now automatically converted to work with our document generator.
+
+Generated on: {{ timestamp }} 

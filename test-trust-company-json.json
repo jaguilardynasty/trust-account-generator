@@ -1,0 +1,100 @@
+{
+  "trust_name": "B.J. Family Trust 1",
+  "why_do_you_want_to_protect_assets": "Asset protection and estate planning",
+  "people": [
+    {
+      "full_name": "Billy James",
+      "first_name": "Billy",
+      "last_name": "James",
+      "email": "billy.james@example.com",
+      "phone": "+1-555-123-4567",
+      "address": {
+        "address_line_1": "123 Main Street, Suite 100, Anytown, NY 10001"
+      },
+      "is_grantor": true,
+      "is_beneficiary": false,
+      "is_trustee": false,
+      "is_successor_trustee": false,
+      "is_administrator": false,
+      "is_advisor": false,
+      "is_trust_protector": false,
+      "is_investment_advisor": false,
+      "is_distribution_committee": false
+    },
+    {
+      "full_name": "Sarah James",
+      "first_name": "Sarah",
+      "last_name": "James",
+      "email": "sarah.james@example.com",
+      "phone": "+1-555-123-4568",
+      "is_grantor": false,
+      "is_beneficiary": true,
+      "is_trustee": false,
+      "is_successor_trustee": false,
+      "is_administrator": false,
+      "is_advisor": false,
+      "is_trust_protector": false,
+      "is_investment_advisor": false,
+      "is_distribution_committee": false
+    },
+    {
+      "full_name": "Michael James", 
+      "first_name": "Michael",
+      "last_name": "James",
+      "email": "michael.james@example.com",
+      "phone": "+1-555-123-4569",
+      "is_grantor": false,
+      "is_beneficiary": true,
+      "is_trustee": false,
+      "is_successor_trustee": false,
+      "is_administrator": false,
+      "is_advisor": false,
+      "is_trust_protector": false,
+      "is_investment_advisor": false,
+      "is_distribution_committee": false
+    },
+    {
+      "full_name": "Dynasty Trust Company",
+      "email": "lpaulus@getdynasty.com",
+      "phone": "+1-555-DYNASTY",
+      "is_grantor": false,
+      "is_beneficiary": false,
+      "is_trustee": true,
+      "is_successor_trustee": false,
+      "is_administrator": false,
+      "is_advisor": false,
+      "is_trust_protector": false,
+      "is_investment_advisor": false,
+      "is_distribution_committee": false
+    }
+  ],
+  "assets": [
+    {
+      "asset_name": "TechCorp Shares",
+      "asset_description": "Business Interest"
+    },
+    {
+      "asset_name": "Real Estate Portfolio",
+      "asset_description": "Commercial Properties"
+    }
+  ],
+  "allocations": [
+    {
+      "person": {
+        "full_name": "Sarah James"
+      },
+      "distribution_percentage": "50.00"
+    },
+    {
+      "person": {
+        "full_name": "Michael James"
+      },
+      "distribution_percentage": "50.00"
+    }
+  ],
+  "company_name": "TechCorp",
+  "trust_number": 1,
+  "timestamp": "2025-07-21T08:48:07.013Z",
+  "equity_amount": "25% equity stake",
+  "transfer_date": "2025-08-20"
+} 
